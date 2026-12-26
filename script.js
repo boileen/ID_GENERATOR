@@ -11,7 +11,7 @@ studentForm.addEventListener('submit', function (event) {
 
     if (!studentName || !schoolName || !course) {
         cardResult.hidden = true;
-        formMessage.textContent = 'Please fill in your name, school, and course.';
+        formMessage.textContent = 'Please fill in all fields before generating your card.';
         return;
     }
 
