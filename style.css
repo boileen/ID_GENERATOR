@@ -5,7 +5,7 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
     background: #f0f4f8;
     color: #1e293b;
     min-height: 100vh;
@@ -46,6 +46,7 @@ input {
     border: 1px solid #cbd5e1;
     border-radius: 8px;
     font-size: 16px;
+    font-family: inherit;
 }
 
 button {
@@ -56,6 +57,7 @@ button {
     border: none;
     border-radius: 8px;
     font-size: 16px;
+    font-family: inherit;
     font-weight: bold;
     cursor: pointer;
 }
@@ -76,33 +78,74 @@ button:hover {
 }
 
 .student-card {
-position: relative;
-overflow: hidden;
-padding: 28px;
-border-radius: 16px;
-background: linear-gradient(135deg, #1d4ed8, #4338ca);
-color: white;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    padding: 28px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #142d70, #3730a3 65%, #6352c8);
+    color: white;
+    box-shadow: 0 16px 35px rgba(30, 41, 110, 0.25);
+    overflow-wrap: anywhere;
 }
 
-.student-card h3 {
-    font-size: 24px;
-    margin-bottom: 12px;
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 32px;
 }
 
-.student-card p {
-    margin-bottom: 10px;
-    color: #e0e7ff;
+.card-brand {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    color: #dbeafe;
 }
 
 .card-label {
-display: inline-block;
-margin-top: 12px;
-padding: 6px 12px;
-border: 1px solid rgba(255, 255, 255, 0.6);
-border-radius: 20px;
-font-size: 12px;
-letter-spacing: 2px;
+    padding: 7px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.card-field-label {
+    display: block;
+    margin-bottom: 5px;
+    color: #c7d2fe;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.card-identity h3 {
+    font-size: 26px;
+    line-height: 1.2;
+}
+
+.card-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 18px;
+    margin-top: 26px;
+}
+
+.card-details p {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+#cardNumber {
+    margin-top: 26px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    color: #e0e7ff;
+    font-size: 12px;
+    letter-spacing: 0.04em;
 }
 
 .form-message {

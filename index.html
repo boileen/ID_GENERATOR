@@ -30,11 +30,25 @@
     <h2>Your Student Card</h2>
 
     <div class="student-card">
-    <h3 id="cardStudentName">Student Name</h3>
-    <p id="cardSchoolName">School Name</p>
-    <p id="cardCourse">Course of Study</p>
-    <p id="cardNumber">Card No: SC-2026</p>
-    <span class="card-label">STUDENT</span>
+        <div class="card-header">
+            <span class="card-brand">STUDENT ID</span>
+            <span class="card-label">STUDENT</span>
+        </div>
+        <div class="card-identity">
+            <span class="card-field-label">Full name</span>
+            <h3 id="cardStudentName">Student Name</h3>
+        </div>
+        <div class="card-details">
+            <div>
+                <span class="card-field-label">School</span>
+                <p id="cardSchoolName">School Name</p>
+            </div>
+            <div>
+                <span class="card-field-label">Course of study</span>
+                <p id="cardCourse">Course of Study</p>
+            </div>
+        </div>
+        <p id="cardNumber">Card No: SC-2026</p>
     </div>
 </div>
 </body>
